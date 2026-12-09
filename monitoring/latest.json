@@ -1,16 +1,16 @@
 {
-  "date": "2026-12-08 11:03",
+  "date": "2026-12-09 11:45",
   "model_version": "1",
-  "window_end": "2026-12-08 11:00:00",
+  "window_end": "2026-12-09 11:00:00",
   "n_forecasts": 13776,
-  "live_RMSE": 21.703,
-  "live_MAE": 16.895,
-  "live_R2": 0.748,
-  "live_Category_Acc_%": 68.45,
+  "live_RMSE": 21.474,
+  "live_MAE": 16.628,
+  "live_R2": 0.6894,
+  "live_Category_Acc_%": 68.42,
   "reference_test_RMSE": 16.278,
-  "psi_aqi": 0.5821,
-  "psi_pm2_5": 0.4498,
+  "psi_aqi": 1.1171,
+  "psi_pm2_5": 0.7275,
   "alert_performance": true,
   "alert_drift": true,
-  "live_persistence_RMSE": 25.17
+  "live_persistence_RMSE": 26.842
 }
